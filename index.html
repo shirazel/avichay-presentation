@@ -324,6 +324,13 @@ tr:last-child td{border-bottom:none}
           <span class="toc-sub">האתר עולה לאוויר: גיטהאב, GitHub Pages, שינוי ראשון לבד וגיליון הפוסטים</span>
         </span>
       </button>
+      <button class="toc-item" type="button" data-target="lesson6-divider">
+        <span class="toc-num">06</span>
+        <span class="toc-text">
+          <span class="toc-title">שיעור 6</span>
+          <span class="toc-sub">עיצוב, מסך ניהול הפוסטים, עמוד הספר, דומיין, Claude Code וסוכן התפעול הראשון</span>
+        </span>
+      </button>
     </div>
     <a class="notebook-card" href="https://notebook.google.com/notebook/71931c1a-ad9d-40bd-b4ec-9f67eb5b251f" target="_blank" rel="noopener">
       <span class="nb-mark">Gemini Notebook</span>
@@ -951,6 +958,161 @@ tr:last-child td{border-bottom:none}
       <div><span class="k">3</span><span>לבקש מקלוד לסכם את השיעור לקובץ בפרויקט, כולל כתובת האתר, שם המאגר, שם המשתמש בגיטהאב והקישור לגיליון</span></div>
       <div><span class="k">4</span><span>לבדוק אם מערכת הסליקה יכולה לשלוח לקונה קישור להורדה מיד אחרי התשלום</span></div>
       <div><span class="k">בהמשך</span><span>אזור ניהול משלך, מבוסס גוגל שיטס: פוסטים, עדכונים, משאבים, המלצות והוספת עמודים, הכל בלי קוד. ובנוסף, חיבור הדומיין</span></div>
+    </div>
+  </section>
+  <!-- lesson 6 divider -->
+  <section class="slide center divider" id="lesson6-divider" data-hint="שיעור 6">
+    <div class="divider-num">06</div>
+    <div class="term">Lesson</div>
+    <h1>שיעור 6</h1>
+    <p class="lede">האתר מתקדם, וסוכן התפעול הראשון שלך</p>
+  </section>
+  <!-- lesson 6, recording (placeholder until the recording is uploaded) -->
+  <section class="slide" data-hint="הקלטת השיעור">
+    <div class="term">Recording</div>
+    <h2>הקלטת שיעור 6</h2>
+    <p class="lede">צפייה חוזרת בשיעור.</p>
+    <div class="embedwrap" style="display:grid;place-items:center;background:var(--card);border:1px dashed var(--line)">
+      <p class="lede" style="text-align:center;margin:0">ההקלטה תעלה כאן אחרי השיעור</p>
+    </div>
+  </section>
+  <!-- lesson 6, goal -->
+  <section class="slide" data-hint="המטרה של היום">
+    <div class="term">Goal</div>
+    <h2>המטרה של היום</h2>
+    <p class="lede">האתר שלך באוויר. היום הוא מתחיל להיראות ולעבוד כמו אתר של עסק, ואתה מקבל עוזר ראשון במחשב שעושה בשבילך חלק מהעבודה.</p>
+    <div class="why">
+      <div><span class="k">עיצוב</span><span>תיקונים שהופכים את האתר לנקי, ברור ונוח, גם בטלפון</span></div>
+      <div><span class="k">פוסטים</span><span>מסך ניהול משלך: כותבים פוסט, מפרסמים, והוא מופיע באתר</span></div>
+      <div><span class="k">הספר</span><span>עמוד מכירה לספר, מחובר למערכת הסליקה שלך</span></div>
+      <div><span class="k">דומיין</span><span>בוחרים שם לאתר וקונים אותו</span></div>
+      <div><span class="k">סוכן</span><span>מתקינים את Claude Code ומקימים את סוכן התפעול הראשון</span></div>
+    </div>
+  </section>
+  <!-- lesson 6, design -->
+  <section class="slide" data-hint="תיקוני עיצוב">
+    <div class="term">Design</div>
+    <h2>תיקוני עיצוב וחוויית משתמש</h2>
+    <p class="lede">לא מתקנים הכל בבת אחת. בוחרים 3 עד 5 תיקונים שהכי משפיעים, ועוברים עליהם אחד אחד במחזור השינוי: מבקשים, מעלים, בודקים בטלפון.</p>
+    <div class="promptbox">
+      <div class="pb-top"><span>סקירה של מעצב</span><button class="copy">העתקה</button></div>
+      <div class="pb-body">תסתכל על האתר שלי כמו מעצב אתרים ומומחה לחוויית משתמש. מצורף צילום מסך של האתר במחשב ובטלפון.
+המטרה המרכזית של האתר: שגולש יבין תוך כמה שניות מה זה בית לא"ה, ושיקנה את הספר או את ההקלטות.
+תן לי רשימה של עד 7 תיקונים, מהחשוב ביותר לפחות חשוב. ליד כל תיקון: מה הבעיה, למה היא מפריעה לגולש, ומה אתה מציע במקום. עוד לא לשנות קוד.</div>
+    </div>
+    <div class="promptbox" style="margin-top:14px">
+      <div class="pb-top"><span>תיקון אחד</span><button class="copy">העתקה</button></div>
+      <div class="pb-body">בוא נבצע את תיקון מספר [מספר] מהרשימה.
+תן לי את הקובץ המלא והמעודכן, ותגיד לי במשפט אחד מה שינית ואיך לבדוק את זה בטלפון.</div>
+    </div>
+  </section>
+  <!-- lesson 6, posts admin -->
+  <section class="slide" data-hint="מסך ניהול הפוסטים">
+    <div class="term">Admin</div>
+    <h2>מסך ניהול הפוסטים</h2>
+    <p class="lede">הדלת הפרטית שלך לאתר. רק אתה נכנס אליה, ודרכה הפוסטים נכנסים לגיליון ומשם לאתר.</p>
+    <div class="why">
+      <div><span class="k">1</span><span><b>שומרים במועדפים.</b> את כתובת מסך הניהול שומרים במועדפים בדפדפן. זו הכניסה שלך מעכשיו</span></div>
+      <div><span class="k">2</span><span><b>כותבים פוסט.</b> כותרת, נושא, תקציר ותוכן, ושומרים כ"טיוטה"</span></div>
+      <div><span class="k">3</span><span><b>בודקים בגיליון.</b> הפוסט מופיע כשורה חדשה בלשונית "פוסטים"</span></div>
+      <div><span class="k">4</span><span><b>מפרסמים.</b> משנים את הסטטוס ל"מפורסם", ופותחים את האתר בטלפון. הפוסט שם</span></div>
+      <div><span class="k">5</span><span><b>מכניסים את מה שכתבת.</b> מעבירים את הפוסטים שכתבת במהלך השבוע דרך המסך</span></div>
+    </div>
+    <p class="lede" style="margin-top:14px">אם נכנסים לגוגל עם כמה חשבונות באותו דפדפן, המסך עלול להציג שגיאה. פותחים אותו בדפדפן שמחובר רק לחשבון שלך.</p>
+  </section>
+  <!-- lesson 6, book page -->
+  <section class="slide" data-hint="עמוד הספר">
+    <div class="term">Sales</div>
+    <h2>עמוד הספר</h2>
+    <p class="lede">זה העמוד הכי חשוב באתר, כי דרכו מוכרים. מדביקים בשיחה בפרויקט של האתר.</p>
+    <div class="promptbox">
+      <div class="pb-top"><span>בניית עמוד הספר</span><button class="copy">העתקה</button></div>
+      <div class="pb-body">אני רוצה לבנות עמוד מכירה לספר שלי באתר, בעיצוב של שאר האתר.
+בעמוד: תמונת הספר, משפט אחד שמסביר למי הספר ומה הוא נותן, תיאור קצר, מה מקבלים (ספר מודפס עם משלוח או ספר דיגיטלי), מחיר, כפתור קנייה, ו-2 עד 3 המלצות.
+את כפתור הקנייה מחברים לקישור התשלום ממערכת הסליקה שלי: [להדביק קישור].
+לפני שאתה בונה, שאל אותי מה חסר לך: טקסטים, תמונות ומחירים. בסוף תן לי את כל הקבצים המלאים, ותגיד לי איפה כל אחד יושב בגיטהאב.</div>
+    </div>
+  </section>
+  <!-- lesson 6, domain -->
+  <section class="slide" data-hint="דומיין">
+    <div class="term">Domain</div>
+    <h2>דומיין, הכתובת של האתר</h2>
+    <p class="lede">היום בוחרים וקונים. את החיבור לגיטהאב עושים אחרי שהקנייה מאושרת.</p>
+    <div class="why">
+      <div><span class="k">1</span><span><b>בוחרים שם.</b> קצר, קל לאיות בטלפון, וקשור לבית לא"ה. כדאי לבדוק 2 עד 3 אפשרויות</span></div>
+      <div><span class="k">2</span><span><b>מחליטים על הסיומת.</b> co.il, com, או את שתיהן</span></div>
+      <div><span class="k">3</span><span><b>קונים.</b> אצל חברת דומיינים. שומרים את פרטי הכניסה במקום בטוח</span></div>
+      <div><span class="k">4</span><span><b>מחברים.</b> בהגדרות Pages במאגר, עם הדרכה מסך אחר מסך מקלוד</span></div>
+    </div>
+    <div class="promptbox" style="margin-top:14px">
+      <div class="pb-top"><span>עזרה בבחירת דומיין</span><button class="copy">העתקה</button></div>
+      <div class="pb-body">אני רוצה לקנות דומיין לאתר של בית לא"ה. האתר יושב ב-GitHub Pages.
+תציע לי 5 שמות קצרים וברורים, תסביר בקצרה את ההבדל בין co.il ל-com, ואחרי שאבחר, תדריך אותי מסך אחר מסך בקנייה ובחיבור לגיטהאב.</div>
+    </div>
+  </section>
+  <!-- lesson 6, claude code -->
+  <section class="slide" data-hint="Claude Code">
+    <div class="term">Claude Code</div>
+    <h2>Claude Code, קלוד שעובד במחשב שלך</h2>
+    <p class="lede">עד היום קלוד הכין לך קבצים ואתה העברת אותם. Claude Code יכול לעבוד ישירות עם קבצים במחשב, ורק בתיקייה שאתה בוחר.</p>
+    <div class="why">
+      <div><span class="k">רק התיקייה</span><span>הוא רואה רק את התיקייה שפתחת בשבילו, ולא את שאר המחשב</span></div>
+      <div><span class="k">אתה מאשר</span><span>לפני פעולה במחשב, למשל הרצת פקודה או שינוי קבצים, הוא מבקש אישור, ואתה מחליט</span></div>
+      <div><span class="k">תיקייה נפרדת</span><span>פותחים לו תיקייה משלו לעבודה על העסק. לא נותנים לו את כל המסמכים האישיים</span></div>
+    </div>
+    <div class="promptbox" style="margin-top:14px">
+      <div class="pb-top"><span>הדרכה בהתקנה</span><button class="copy">העתקה</button></div>
+      <div class="pb-body">אני רוצה להתקין את Claude Code על מחשב חלונות. אני לא מתכנת.
+תדריך אותי מסך אחר מסך: בכל פעם רק צעד אחד, ותחכה שאגיד לך מה אני רואה, או שאשלח צילום מסך, לפני הצעד הבא. אם צריך להתקין משהו נוסף בדרך, תסביר לי במשפט מה זה ולמה צריך אותו.</div>
+    </div>
+  </section>
+  <!-- lesson 6, agency map -->
+  <section class="slide" data-hint="סוכנות התפעול">
+    <div class="term">Agents</div>
+    <h2>סוכנות התפעול של בית לא"ה</h2>
+    <p class="lede">תיקייה ראשית אחת במחשב, ובתוכה תיקייה לכל סוכן. אתה שם בתיקייה קובץ, והסוכן יודע מה לעשות איתו. היום מקימים את הראשון, ובשיעור הבא את השאר.</p>
+    <div class="why">
+      <div><span class="k">תוכן</span><span>שמים מסמך בתיקיית "פוסטים חדשים", והסוכן הופך אותו לפוסט מוכן: כותרת, נושא, תקציר ותוכן</span></div>
+      <div><span class="k">תמונות</span><span>מקטין תמונות ונותן להן שמות מסודרים, מוכנות לאתר</span></div>
+      <div><span class="k">שיווק</span><span>מכל פוסט שהתפרסם מכין טיוטת פוסט לרשתות וטיוטת ניוזלטר</span></div>
+      <div><span class="k">סיכום</span><span>פעם בשבוע: מה עלה לאתר ומה מחכה לאישור שלך</span></div>
+      <div><span class="k">הכלל</span><span>הסוכנים מכינים טיוטות. אתה מאשר מה מתפרסם</span></div>
+    </div>
+  </section>
+  <!-- lesson 6, first agent -->
+  <section class="slide" data-hint="הסוכן הראשון">
+    <div class="term">Agent 1</div>
+    <h2>הסוכן הראשון: סוכן התוכן</h2>
+    <p class="lede">סוכן הוא קובץ הוראות קבוע (סקיל) שאומר לקלוד מה עושים עם מה שנכנס לתיקייה. כותבים אותו פעם אחת, ומשתמשים בו כל פעם מחדש.</p>
+    <div class="why">
+      <div><span class="k">1</span><span><b>תיקייה ראשית.</b> במחשב פותחים תיקייה בשם "בית לאה, סוכנות", ופותחים אותה ב-Claude Code</span></div>
+      <div><span class="k">2</span><span><b>מקימים את הסוכן.</b> מדביקים את הפרומפט שלמטה, ועונים על השאלות של קלוד</span></div>
+      <div><span class="k">3</span><span><b>מנסים.</b> שמים מסמך אחד בתיקיית "פוסטים חדשים", וכותבים לקלוד: "תטפל בפוסטים החדשים"</span></div>
+      <div><span class="k">4</span><span><b>בודקים ומשפרים.</b> אם משהו לא מדויק, אומרים לקלוד מה לשנות ומבקשים שיעדכן את הסקיל</span></div>
+    </div>
+    <div class="promptbox" style="margin-top:14px">
+      <div class="pb-top"><span>הקמת סוכן התוכן</span><button class="copy">העתקה</button></div>
+      <div class="pb-body">אני רוצה להקים בתיקייה הזו סוכן תוכן לאתר של בית לא"ה.
+1. צור כאן שלוש תיקיות: "פוסטים חדשים", "מוכן לפרסום", "טופל".
+2. צור סקיל בשם "סוכן תוכן", שכשאני כותב "תטפל בפוסטים החדשים":
+   - קורא כל מסמך בתיקיית "פוסטים חדשים".
+   - מכין ממנו פוסט לאתר עם השדות: כותרת, נושא, תקציר (עד 2 משפטים), תוכן. שומר על הסגנון שלי, מתקן רק שגיאות כתיב ופיסוק, ולא ממציא תוכן.
+   - שומר את הפוסט המוכן כקובץ בתיקיית "מוכן לפרסום", ומעביר את המסמך המקורי ל"טופל".
+   - לא מוחק כלום, ובסוף אומר לי מה הכין.
+לפני שאתה יוצר, שאל אותי שאלות הבהרה, למשל על הנושאים באתר ועל סגנון הכתיבה שלי.</div>
+    </div>
+  </section>
+  <!-- lesson 6, homework -->
+  <section class="slide" data-hint="משימות להמשך">
+    <div class="term">Next</div>
+    <h2>משימות להמשך</h2>
+    <p class="lede">עד המפגש הבא.</p>
+    <div class="why">
+      <div><span class="k">1</span><span><b>להעביר 2 עד 3 מסמכים דרך סוכן התוכן,</b> ולפרסם אותם באתר דרך מסך הניהול</span></div>
+      <div><span class="k">2</span><span>לרשום אילו משימות בעסק הכי מעיקות עליך. מהרשימה הזו נבנה את שאר הסוכנים</span></div>
+      <div><span class="k">3</span><span>להשלים טקסטים, תמונות ומחירים שחסרים לעמוד הספר</span></div>
+      <div><span class="k">4</span><span>לבקש מקלוד לסכם את השיעור לקובץ בפרויקט, כולל כתובת מסך הניהול, הדומיין והתיקייה של הסוכנות</span></div>
+      <div><span class="k">בהמשך</span><span>הקמת שאר הסוכנים, חיבור סוכן התוכן ישירות לגיליון, וחיבור הדומיין</span></div>
     </div>
   </section>
   <!-- resources -->
